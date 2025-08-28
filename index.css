@@ -1,0 +1,408 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: calc(445px + 665px);
+    position: relative;
+    background-color: black;
+}
+
+.main_1 {
+    width: calc(445px + 665px);
+    height: 824px;
+    background-color: black;
+    z-index: 0;
+
+    nav {
+        h3 {
+            font-family: Space Grotesk;
+            font-weight: 700;
+            font-size: 32px;
+            line-height: 32px;
+            letter-spacing: -0.44px;
+            margin-top: 39px;
+            color: #FFFFFF;
+        }
+
+        .icon {
+            height: 25px;
+            margin-top: 43px;
+            margin-right: 29.51px;
+            object-fit: cover;
+        }
+    }
+
+    .coil {
+        width: 530px;
+        height: 129px;
+        position: absolute;
+        left: -220px;
+        top: 133px;
+    }
+
+    .content {
+        width: 706px;
+        height: 303px;
+        margin-top: 127px;
+        margin-bottom: 66px;
+
+        h1 {
+            span {
+                font-family: Space Grotesk;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 88px;
+                line-height: 88px;
+                letter-spacing: -2.5px;
+                color: #FFFFFF;
+
+            }
+
+            .ul-tx {
+                border-bottom: 5px solid #4EE1A0;
+            }
+        }
+
+        p {
+            font-family: Space Grotesk;
+            font-weight: 500;
+            font-style: Medium;
+            font-size: 18px;
+            line-height: 28px;
+            letter-spacing: 0px;
+            color: #FFFFFF;
+            margin-top: 41px;
+        }
+    }
+
+    a {
+        font-family: Space Grotesk;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 26px;
+        letter-spacing: 2.29px;
+        text-decoration: 0;
+        margin-bottom: 10px;
+        color: #FFFFFF;
+
+        &:hover {
+            color: #4EE1A0;
+        }
+    }
+
+    hr {
+        width: 120px;
+        height: 2px;
+        border: solid #4EE1A0;
+        opacity: 1;
+    }
+
+    .man {
+        width: 445px;
+        height: 720px;
+        position: absolute;
+        top: 0;
+        right: 0;
+        z-index: -1;
+    }
+
+    .circle {
+        width: 129px;
+        height: 129px;
+        border-radius: 50%;
+        border: 1px solid #FFFFFF;
+        position: absolute;
+        right: 380px;
+        bottom: 174px;
+    }
+}
+
+.container {
+
+
+    .content_2 {
+        max-width: 1110px;
+        height: 327px;
+        border-top: 1px solid #FFFFFF;
+        padding: 72px 5px 5px 0px;
+        gap: 58px;
+        position: relative;
+
+        .boxies {
+            width: 345px;
+            height: 98px;
+            gap: 14px;
+
+            h2 {
+                font-family: Space Grotesk;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 48px;
+                line-height: 56px;
+                letter-spacing: -1.5px;
+                color: #FFFFFF;
+            }
+
+            p {
+                font-family: Space Grotesk;
+                font-weight: 500;
+                font-size: 18px;
+                line-height: 28px;
+                letter-spacing: 0px;
+                color: #D9D9D9;
+            }
+        }
+    }
+}
+
+.coil_2 {
+    width: 530px;
+    height: 129px;
+    position: absolute;
+    right: -204px;
+    bottom: -450px;
+}
+
+
+
+
+.main_2 {
+    width: 1110px;
+    height: 1767px;
+    margin-top: 140px;
+    gap: 30px;
+
+    nav {
+        h2 {
+            font-family: Space Grotesk;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 88px;
+            line-height: 88px;
+            letter-spacing: -2.5px;
+            color: #FFFFFF;
+        }
+
+        a {
+            font-family: Space Grotesk;
+            font-weight: 700;
+            font-size: 16px;
+            line-height: 26px;
+            letter-spacing: 2.29px;
+            text-decoration: underline;
+            text-decoration-color: #4EE1A0;
+            text-underline-offset: 10px;
+            color: #FFFFFF;
+        }
+
+    }
+
+    .big_boxies {
+        width: 540px;
+        height: 487px;
+
+        .cover {
+            width: 540px;
+            height: 400px;
+            background-image: url(./images/Bitmap.jpg);
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+
+            &:hover .overlay {
+                display: flex;
+            }
+
+            .overlay {
+                background-color: rgba(0, 0, 0, 0.501);
+                display: none;
+
+                a {
+                    font-family: Space Grotesk;
+                    font-weight: 700;
+                    font-size: 16px;
+                    line-height: 26px;
+                    letter-spacing: 2.29px;
+                    color: #FFFFFF;
+                    text-decoration: underline;
+                    text-decoration-color: #4EE1A0;
+                    text-underline-offset: 10px;
+                    margin-top: 48px;
+                    cursor: pointer;
+
+                    &:hover {
+                        color: #4EE1A0;
+                    }
+                }
+            }
+        }
+
+        .cover_2 {
+            background-image: url(./images/Bitmap\ \(1\).jpg);
+        }
+
+        .cover_3 {
+            background-image: url(./images/Bitmap\ \(2\).jpg);
+        }
+
+        .cover_4 {
+            background-image: url(./images/Bitmap\ \(3\).jpg);
+        }
+
+        .cover_5 {
+            background-image: url(./images/Bitmap\ \(4\).jpg);
+        }
+
+        .cover_6 {
+            background-image: url(./images/Bitmap.png);
+        }
+
+        h4 {
+            font-family: Space Grotesk;
+            font-weight: 700;
+            font-size: 24px;
+            line-height: 32px;
+            color: #FFFFFF;
+            margin-top: 20px;
+        }
+
+        p {
+
+            span {
+                font-family: Space Grotesk;
+                font-weight: 500;
+                font-size: 18px;
+                line-height: 28px;
+                letter-spacing: 0px;
+                color: #D9D9D9;
+                margin-right: 18px;
+            }
+        }
+    }
+}
+
+footer {
+    height: 675px;
+    background-color: #242424;
+    margin-top: 139px;
+
+    /* coil image */
+    .coil {
+        width: 530px;
+        height: 129px;
+        left: -205px;
+        z-index: 1;
+    }
+
+    .container {
+        background-color: #242424;
+        margin-top: 84px;
+
+        .top {
+            height: 327px;
+            gap: 220px;
+
+            .left {
+                width: 445px;
+
+                h1 {
+                    font-family: Space Grotesk;
+                    font-weight: 700;
+                    font-size: 88px;
+                    line-height: 88px;
+                    letter-spacing: -2.5px;
+                    margin-bottom: 36px;
+                }
+
+                p {
+                    font-family: Space Grotesk;
+                    font-weight: 500;
+                    font-size: 18px;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    color: #D9D9D9;
+
+                }
+
+            }
+
+            .right {
+                width: 445px;
+
+                input {
+                    height: 43px;
+                    border: 0;
+                    border-bottom: 1px solid #FFFFFF;
+                    background-color: #242424 !important;
+                    margin-bottom: 32px;
+                    outline: 0;
+                    color: #FFFFFF;
+
+                    &::placeholder {
+                        font-family: Space Grotesk;
+                        font-weight: 500;
+                        font-size: 16px;
+                        line-height: 26px;
+                        letter-spacing: -0.22px;
+
+                    }
+                }
+
+                .mas {
+                    height: 107px;
+                }
+
+                button {
+                    font-family: Space Grotesk;
+                    font-weight: 700;
+                    font-size: 16px;
+                    line-height: 26px;
+                    letter-spacing: 2.29px;
+                    text-decoration: underline;
+                    text-decoration-color: #4EE1A0;
+                    text-underline-offset: 10px;
+                    color: #FFFFFF;
+
+                    &:hover {
+                        color: #4EE1A0;
+                    }
+                }
+            }
+        }
+
+        .bottom {
+            height: 171px;
+            margin-top: 92px;
+            border-top: 1px solid #FFFFFF;
+
+            .comunication {
+                margin-top: 47px;
+
+                h3 {
+                    font-family: Space Grotesk;
+                    font-weight: 700;
+                    font-size: 32px;
+                    line-height: 32px;
+                    letter-spacing: -0.44px;
+                    color: #FFFFFF;
+                }
+
+                img {
+                    height: 25px;
+                    object-fit: cover;
+                }
+            }
+        }
+    }
+}
+
